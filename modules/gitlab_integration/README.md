@@ -1,6 +1,6 @@
 ## Introducing OpenProject GitLab Integration v2.1.6 GA
 
-<div><a href="https://jb.gg/OpenSourceSupport"><img width="300" src="https://github.com/btey/openproject-gitlab-integration/assets/14983519/bc7b3e7f-163d-4bcf-ab31-9f5982b8d2fc"></a></div>
+<div><a href="https://jb.gg/OpenSourceSupport"><img alt="Open source support" width="300" src="https://github.com/btey/openproject-gitlab-integration/assets/14983519/bc7b3e7f-163d-4bcf-ab31-9f5982b8d2fc"></a></div>
 
 Based on the OpenProject Github Integration, this plugin offers the same functionalities plus other new features. This is the first version that includes the visualization of the status of the *Pipelines* (by now, it is considered in Beta status). You can test it by activating the Pipelines event in the GitLab webhook. Just keep in mind that not all pipelines will be reflected in OpenProject, only Merge Request type pipelines (for more information see the GitLab issue https://gitlab.com/gitlab-org/gitlab/-/issues/345028). Any feedback about the pipelines feature would be very appreciated, whether it works or if issues arise (you can use this ticket https://github.com/btey/openproject-gitlab-integration/issues/43).
 
@@ -8,9 +8,9 @@ In this version it has also been implemented that **all linked or referenced** I
 
 If there are labels related to the Issue or MR, a button with the label icon will appear. By clicking the button you can show/hide the associated labels.
 
-<img width="531" src="https://github.com/btey/openproject-gitlab-integration/assets/14983519/00b19597-2b1b-4b93-9a20-155c40efeb3f">
+<img alt="GitLab integration showing linked issues and merge requests" width="531" src="https://github.com/btey/openproject-gitlab-integration/assets/14983519/00b19597-2b1b-4b93-9a20-155c40efeb3f">
 <br><br>
-<img width="532" src="https://github.com/btey/openproject-gitlab-integration/assets/14983519/98fd20f7-83c2-4003-aca9-f33657e1b4cb">
+<img alt="GitLab integration showing associated labels" width="532" src="https://github.com/btey/openproject-gitlab-integration/assets/14983519/98fd20f7-83c2-4003-aca9-f33657e1b4cb">
 
 ## Overview
 
@@ -50,7 +50,7 @@ A typical workflow on GitLab side would be:
 
 1. **Create Issue.**
 
-   <img src="doc/op-issue-opened.png" width="500">
+   <img alt="OpenProject activity for a newly opened GitLab issue" src="doc/op-issue-opened.png" width="500">
 
    > **Issue Opened:** Issue 6 New contact form - OP#18 for Scrum project has been opened by Administrator.
 
@@ -58,7 +58,7 @@ A typical workflow on GitLab side would be:
 
    If the reference is included in the title, the comments will not need a reference. By default, all comments will use the title as a reference.
 
-   <img src="doc/op-commented-in-issue.png" width="500">
+   <img alt="GitLab issue comment replicated in OpenProject" src="doc/op-commented-in-issue.png" width="500">
 
    > **Commented in Issue:** Administrator commented this WP in Issue 6 New contact form - OP#18 on Scrum project:
    >
@@ -66,7 +66,7 @@ A typical workflow on GitLab side would be:
 
 3. **Create Merge Request.**
 
-   <img src="doc/op-mr-opened.png" width="500">
+   <img alt="OpenProject activity and status change for a newly opened merge request" src="doc/op-mr-opened.png" width="500">
 
    > **MR Opened:** Merge request 25 Draft: Resolve "New contact form - OP#18" for Scrum project has been opened by Administrator.
    >
@@ -75,7 +75,7 @@ A typical workflow on GitLab side would be:
 
 4. **Comment in Merge Request.**
 
-   <img src="doc/op-commented-in-mr.png" width="500">
+   <img alt="GitLab merge request comment replicated in OpenProject" src="doc/op-commented-in-mr.png" width="500">
 
    > **Commented in MR:** Administrator commented this WP in Merge request 25 Draft: Resolve "New contact form - OP#18" on Scrum project:
    >
@@ -85,7 +85,7 @@ A typical workflow on GitLab side would be:
 
    If the reference is NOT included in the title of the Issue/MR, the comments will need a reference. In OpenProject the comment will be saved as "referenced" in Issue/MR.
 
-   <img src="doc/op-referenced-in-issue.png" width="500">
+   <img alt="OpenProject work package referenced in a GitLab issue comment" src="doc/op-referenced-in-issue.png" width="500">
 
    > **Referenced in Issue:** Administrator referenced this WP in Issue 2 New backend pipeline on Scrum project:
    >
@@ -95,7 +95,7 @@ A typical workflow on GitLab side would be:
 
 6. **New commit in Merge Request.**
 
-   <img src="doc/op-pushed-in-mr.png" width="500">
+   <img alt="OpenProject activity for a commit pushed to a merge request" src="doc/op-pushed-in-mr.png" width="500">
 
    > **Pushed in MR:** Administrator pushed fca3d6fb to Scrum project at 2021-03-08T08:01:57+00:00:
    >
@@ -103,7 +103,7 @@ A typical workflow on GitLab side would be:
 
 7. **Comment in a new commit of the Merge Request.**
 
-   <img src="doc/op-referenced-in-commit.png" width="500">
+   <img alt="OpenProject work package referenced in a GitLab commit comment" src="doc/op-referenced-in-commit.png" width="500">
 
    > **Referenced in Commit:** Administrator referenced this WP in a Commit Note 0bf0e3e9 on Scrum project:
    >
@@ -111,7 +111,7 @@ A typical workflow on GitLab side would be:
 
 8. **Merge Request merged (generates up to 3 events).**
 
-   <img src="doc/op-mr-merged-event-2.png" width="500">
+   <img alt="OpenProject activity for commits pushed when merging a merge request" src="doc/op-mr-merged-event-2.png" width="500">
 
    > **Pushed in MR:** Administrator pushed 1da09cb4 to Scrum project at 2021-03-05T14:57:37+00:00:
    >
@@ -123,14 +123,14 @@ A typical workflow on GitLab side would be:
    >
    > See merge request root/scrum!9
 
-   <img src="doc/op-mr-merged-event-3.png" width="500">
+   <img alt="OpenProject activity and status change for a merged GitLab merge request" src="doc/op-mr-merged-event-3.png" width="500">
 
    > **MR Merged:** Merge request 24 Resolve "New contact form - OP#18" for Scrum project has been merged by Administrator.
    >
    > **Status** changed from _In progress_
    > **to** _Developed_
 
-   <img src="doc/op-mr-merged-event-4.png" width="500">
+   <img alt="OpenProject activity for a GitLab issue closed after merging" src="doc/op-mr-merged-event-4.png" width="500">
 
    > **Issue Closed:** Issue 6 New contact form - OP#18 for Scrum project has been closed by Administrator.
 
